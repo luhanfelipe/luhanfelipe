@@ -11,7 +11,7 @@ Eu Gosto de transformar o que estudo em projetos reais e aprender um pouco mais 
 
 ### 🤖 Linguagens e Tecnologias
 
-[![My Skills](https://skillicons.dev/icons?i=java,php,laravel,nextjs,svelte,ts,js,py,html,css,mysql,linux,git,github,vscode,docker&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,php,laravel,nextjs,svelte,ts,js,py,html,css,mysql,linux,git,github,vscode,docker&theme=light&perline=8)](https://skillicons.dev)
 
 <br/>
 
