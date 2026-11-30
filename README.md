@@ -1,4 +1,4 @@
-# 🧑‍💻 Luhan Felipe
+# 👨🏻‍💻 Luhan Felipe Barbosa Leitão
 
 **`Desenvolvedor em Formação`**
 
